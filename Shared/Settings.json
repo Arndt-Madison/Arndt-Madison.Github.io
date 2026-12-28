@@ -1,0 +1,75 @@
+{
+	"site": {
+		"tagline": "",
+		"metaDescription": ""
+	},
+	"brand": {
+		"title": "Madison Arndt",
+		"email": "Arndt.Madison.1999@gmail.com",
+		"logo": "/Shared/Images/2024 headshot.png",
+		"background": "/Shared/Images/THEMADHOOD SQ background 2K-2K.jpg",
+		"copyright": "© 2026 Madison Arndt. All rights reserved.",
+		"brandContext": "",
+		"colors": {
+			"bg": "#000000",
+			"text": "#f5f5f5",
+			"muted": "#b8b8c2",
+			"card": "#17171c",
+			"border": "#2a2a34",
+			"accent": "#74131c",
+			"qrBackground": "#ffffff",
+			"accentSoft": "rgba(177,26,37,.15)",
+			"topbarBg": "#74131c",
+			"footerBg": "#74131c",
+			"linkColor": "#f5f5f5",
+			"buttonBg": "#0f0f12",
+			"buttonText": "#f5f5f5",
+			"heroOverlay": "#0f0f12",
+			"qrForeground": "#000000",
+			"topbarText": "#ffffff",
+			"footerText": "#ffffff",
+			"highlight": "#ffffff",
+			"shadow": "rgba(0,0,0,.35)",
+			"hoverShadow": "rgba(0,0,0,.25)",
+			"modalOverlay": "rgba(0,0,0,.92)",
+			"sectionHeading": "#dc6c76"
+		},
+		"headerTitle": "Madison",
+		"headerSubtitle": "Arndt"
+	},
+	"nav": {
+		"homePath": "/index.html",
+		"items": [
+			{
+				"label": "Home",
+				"href": "/index.html"
+			},
+			{
+				"label": "Card",
+				"href": "/BizCard/index.html"
+			},
+			{
+				"label": "Links",
+				"href": "/Links/index.html"
+			}
+		]
+	},
+	"footer": {
+		"links": [
+			{
+				"label": "Report Site Error",
+				"href": "https://docs.google.com/forms/d/e/1FAIpQLScEL9fV2zCqk1_qBACD8_d3n6YZijVtsHfBHn9kJ6lQaOSi2A/viewform?usp=pp_url&entry.180804820=Arndt-Madison.github.io"
+			},
+			{
+				"label": "Make a Suggestion",
+				"href": "https://docs.google.com/forms/d/e/1FAIpQLSeViY94cExAC7dNsvKy0YPLbiTOZnYgReZQxtwrXzIdXc3wnw/viewform?usp=pp_url&entry.276126743=Arndt-Madison.github.io"
+			}
+		]
+	},
+	"ui": {
+		"menuLabel": "Open navigation",
+		"closeMenuLabel": "Close navigation",
+		"closeImageLabel": "Close image",
+		"loadError": "Site failed to load"
+	}
+}

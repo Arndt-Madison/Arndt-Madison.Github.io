@@ -1,0 +1,73 @@
+{
+  "pageTitle": "Page not found | Madison Arndt",
+  "metaDescription": "The requested page could not be found.",
+  "code": "404",
+  "title": "Page not found",
+  "message": "This page may have moved or the address may be incorrect.",
+  "actions": [
+    {
+      "label": "Return Home",
+      "href": "/"
+    },
+    {
+      "label": "View Links",
+      "href": "/Links/"
+    },
+    {
+      "label": "Business Card",
+      "href": "/BizCard/"
+    }
+  ],
+  "legacyPaths": {
+    "/assets/images/Whep": "/Links/Whep/",
+    "/assets/images/Whep/": "/Links/Whep/",
+    "/assets/images/Whep/index.html": "/Links/Whep/",
+    "/assets/images/2024 headshot.png": "/Shared/Images/2024 headshot.png",
+    "/assets/images/THEMADHOOD SQ background 2K-2K.jpg": "/Shared/Images/THEMADHOOD SQ background 2K-2K.jpg",
+    "/assets/images/2014 Anoka County 4-H Shooting Sports Certificate of Achievement Small Bore.jpg": "/Links/Assets/Images/2014 Anoka County 4-H Shooting Sports Certificate of Achievement Small Bore.jpg",
+    "/assets/images/Venture-11-10-13.jpg": "/Links/Assets/Images/Venture-11-10-13.jpg",
+    "/assets/images/robodics-day-at-the-capital.jpg": "/Links/Assets/Images/robodics-day-at-the-capital.jpg",
+    "/assets/images/Whep/whep2017_individual_portrait_01.jpg": "/Links/Whep/Assets/Images/whep2017_individual_portrait_01.jpg",
+    "/assets/images/Whep/whep2017_activity_table_01.jpg": "/Links/Whep/Assets/Images/whep2017_activity_table_01.jpg",
+    "/assets/images/Whep/whep2017_team_group_stone_wall_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_group_stone_wall_01.jpg",
+    "/assets/images/Whep/whep2017_team_walkway_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_walkway_01.jpg",
+    "/assets/images/Whep/whep2017_individual_portrait_02.jpg": "/Links/Whep/Assets/Images/whep2017_individual_portrait_02.jpg",
+    "/assets/images/Whep/whep2017_activity_table_02.jpg": "/Links/Whep/Assets/Images/whep2017_activity_table_02.jpg",
+    "/assets/images/Whep/whep2017_individual_lakeside_01.jpg": "/Links/Whep/Assets/Images/whep2017_individual_lakeside_01.jpg",
+    "/assets/images/Whep/whep2017_individual_lakeside_02.jpg": "/Links/Whep/Assets/Images/whep2017_individual_lakeside_02.jpg",
+    "/assets/images/Whep/whep2017_walkway_stairs_01.jpg": "/Links/Whep/Assets/Images/whep2017_walkway_stairs_01.jpg",
+    "/assets/images/Whep/whep2017_team_hallway_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_hallway_01.jpg",
+    "/assets/images/Whep/whep2017_activity_table_03.jpg": "/Links/Whep/Assets/Images/whep2017_activity_table_03.jpg",
+    "/assets/images/Whep/whep2017_fun_milk_tower_01.jpg": "/Links/Whep/Assets/Images/whep2017_fun_milk_tower_01.jpg",
+    "/assets/images/Whep/whep2017_team_lakeside_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_lakeside_01.jpg",
+    "/assets/images/Whep/whep2017_evening_group_01.jpg": "/Links/Whep/Assets/Images/whep2017_evening_group_01.jpg",
+    "/assets/images/Whep/whep2017_team_field_walk_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_field_walk_01.jpg",
+    "/assets/images/Whep/whep2017_team_car_selfie_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_car_selfie_01.jpg",
+    "/assets/images/Whep/whep2017_team_event_group_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_event_group_01.jpg",
+    "/assets/images/Whep/whep2017_team_car_selfie_02.jpg": "/Links/Whep/Assets/Images/whep2017_team_car_selfie_02.jpg",
+    "/assets/images/Whep/whep2017_team_bridge_walk_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_bridge_walk_01.jpg",
+    "/assets/images/Whep/whep2017_activity_room_01.jpg": "/Links/Whep/Assets/Images/whep2017_activity_room_01.jpg",
+    "/assets/images/Whep/whep2017_individual_escalator_02.jpg": "/Links/Whep/Assets/Images/whep2017_individual_escalator_02.jpg",
+    "/assets/images/Whep/whep2017_team_group_stone_wall_02.jpg": "/Links/Whep/Assets/Images/whep2017_team_group_stone_wall_02.jpg",
+    "/assets/images/Whep/whep2017_team_group_stone_wall_03.jpg": "/Links/Whep/Assets/Images/whep2017_team_group_stone_wall_03.jpg",
+    "/assets/images/Whep/whep2017_individual_lakeside_03.jpg": "/Links/Whep/Assets/Images/whep2017_individual_lakeside_03.jpg",
+    "/assets/images/Whep/whep2017_team_group_casual_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_group_casual_01.jpg",
+    "/assets/images/Whep/whep2017_individual_portrait_flag_01.jpg": "/Links/Whep/Assets/Images/whep2017_individual_portrait_flag_01.jpg",
+    "/assets/images/Whep/whep2017_team_flag_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_flag_01.jpg",
+    "/assets/images/Whep/whep2017_activity_table_04.jpg": "/Links/Whep/Assets/Images/whep2017_activity_table_04.jpg",
+    "/assets/images/Whep/whep2017_team_group_stone_wall_04.jpg": "/Links/Whep/Assets/Images/whep2017_team_group_stone_wall_04.jpg",
+    "/assets/images/Whep/whep2017_team_parking_lot_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_parking_lot_01.jpg",
+    "/assets/images/Whep/whep2017_activity_display_01.jpg": "/Links/Whep/Assets/Images/whep2017_activity_display_01.jpg",
+    "/assets/images/Whep/whep2017_individual_exhibit_01.jpg": "/Links/Whep/Assets/Images/whep2017_individual_exhibit_01.jpg",
+    "/assets/images/Whep/whep2017_team_car_selfie_03.jpg": "/Links/Whep/Assets/Images/whep2017_team_car_selfie_03.jpg",
+    "/assets/images/Whep/whep2017_activity_table_05.jpg": "/Links/Whep/Assets/Images/whep2017_activity_table_05.jpg",
+    "/assets/images/Whep/whep2017_individual_escalator_01.jpg": "/Links/Whep/Assets/Images/whep2017_individual_escalator_01.jpg",
+    "/assets/images/Whep/whep2017_team_uv_light_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_uv_light_01.jpg",
+    "/assets/images/Whep/whep2017_activity_display_02.jpg": "/Links/Whep/Assets/Images/whep2017_activity_display_02.jpg",
+    "/assets/images/Whep/whep2017_team_parking_lot_02.jpg": "/Links/Whep/Assets/Images/whep2017_team_parking_lot_02.jpg",
+    "/assets/images/Whep/whep2017_team_back_view_01.jpg": "/Links/Whep/Assets/Images/whep2017_team_back_view_01.jpg",
+    "/assets/images/Whep/whep2017_individual_lakeside_04.jpg": "/Links/Whep/Assets/Images/whep2017_individual_lakeside_04.jpg",
+    "/assets/images/Whep/whep2017_team_group_stone_wall_05.jpg": "/Links/Whep/Assets/Images/whep2017_team_group_stone_wall_05.jpg",
+    "/assets/images/Whep/whep2017_team_lakeside_02.jpg": "/Links/Whep/Assets/Images/whep2017_team_lakeside_02.jpg"
+  }
+}
