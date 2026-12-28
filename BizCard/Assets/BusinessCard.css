@@ -27,7 +27,7 @@ body[data-page="business-card"]{background:radial-gradient(circle at top, color-
 	width:100%;
 	height:150px; /* CHANGE THIS to control banner height */
 	background-size:cover;
-	background-position:center 25%;
+	background-position:center 35%;
 	background-repeat:no-repeat;
 	border-bottom:1px solid var(--border);
 	z-index:0;
@@ -91,7 +91,7 @@ body[data-page="business-card"]{background:radial-gradient(circle at top, color-
 	padding:14px 18px;
 	border:1px solid var(--border);
 	border-radius:18px;
-	background:color-mix(in srgb, var(--button-bg) 88%, var(--highlight) 12%);
+	background:var(--button-bg);
 	color:var(--button-text);
 	text-decoration:none;
 	font-weight:600;
@@ -141,7 +141,7 @@ body[data-page="business-card"]{background:radial-gradient(circle at top, color-
 	}
 	
 	.business-card-banner{
-		height:110px; /* CHANGE THIS for mobile banner height */
+		height:92px; /* CHANGE THIS for mobile banner height */
 	}
 
 	.business-card h1{
@@ -157,27 +157,37 @@ body[data-page="business-card"]{background:radial-gradient(circle at top, color-
 		border-radius:16px;
 	}
 }
-/* Business card QR, matching Themadhood's design. */
-.business-card-qr-section{
+/* Two QR cards share one divider and sit side by side. */
+.business-card-qr-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:12px;
     margin-top:26px;
     padding-top:24px;
     border-top:1px solid var(--border);
+}
+.business-card-qr-section{
+    min-width:0;
     display:flex;
     flex-direction:column;
     align-items:center;
+    justify-content:flex-start;
     gap:10px;
 }
-/* The outer 12px frame uses Settings.json > brand.colors.accent. */
 .business-card-qr{
+    width:100%;
+    min-width:0;
+    aspect-ratio:1 / 1;
     background:var(--accent);
-    border-radius:16px;
-    padding:12px;
+    border-radius:12px;
+    padding:8px;
     display:flex;
     align-items:center;
     justify-content:center;
-    max-width:100%;
+    overflow-wrap:anywhere;
 }
 .business-card-qr svg{
+    width:100%;
     max-width:100%;
     height:auto;
     display:block;
@@ -185,4 +195,8 @@ body[data-page="business-card"]{background:radial-gradient(circle at top, color-
 }
 .business-card-qr-caption{margin:0;color:var(--muted);font-size:.92rem}
 .business-card-qr-link{font-size:.79rem;overflow-wrap:anywhere;color:var(--text)}
-.contact-download{width:100%;margin-top:8px}
+.business-card-vcard-download{color:var(--text);font-size:.88rem;font-weight:600;overflow-wrap:anywhere}
+@media(max-width:360px){
+    .business-card-qr-grid{grid-template-columns:1fr}
+    .business-card-qr{max-width:220px}
+}

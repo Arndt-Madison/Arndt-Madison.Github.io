@@ -17,13 +17,12 @@
 			"href": "/Links/"
 		},
 		{
-			"label": "Email Me",
-			"href": "mailto:Arndt.Madison.1999@gmail.com"
+			"label": "Text Me",
+			"href": "sms:+16515550123"
 		},
 		{
-			"label": "Facebook",
-			"href": "https://www.facebook.com/madison.arndt.92/",
-			"newTab": true
+			"label": "Email Me",
+			"href": "mailto:Arndt.Madison.1999@gmail.com"
 		},
 		{
 			"label": "Instagram",
@@ -54,7 +53,7 @@
 		"lastName": "Arndt",
 		"email": "Arndt.Madison.1999@gmail.com",
 		"emailType": "HOME",
-		"phone": "",
+		"phone": "+1 (763) 227-7133",
 		"phoneType": "CELL",
 		"url": "https://Arndt-Madison.github.io/"
 	},

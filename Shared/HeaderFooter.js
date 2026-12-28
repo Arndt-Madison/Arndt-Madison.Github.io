@@ -72,7 +72,6 @@ function renderFooter(settings){
     setText(document.querySelector("[data-footer-copy]"),brand.copyright);
     const email = document.querySelector("[data-footer-email]");
     if (email && brand.email){ email.href = "mailto:" + brand.email; email.textContent = brand.email; }
-    fillNav(document.querySelector("[data-footer-nav]"),settings.nav?.items);
     fillNav(document.querySelector("[data-footer-feedback]"),settings.footer?.links,true);
 }
 

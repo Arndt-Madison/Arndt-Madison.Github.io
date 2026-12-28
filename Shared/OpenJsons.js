@@ -5,7 +5,7 @@ export async function loadJson(path){
 }
 
 const paths = {
-    Settings: "/Settings.json",
+    Settings: "/Shared/Settings.json",
     Index: "/Assets/Index.json",
     Bio: "/Bio/Assets/Bio.json",
     Links: "/Links/Assets/Links.json",
