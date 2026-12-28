@@ -5,8 +5,8 @@
 	<meta name="viewport" content="width=device-width,initial-scale=1" />
 	<meta name="description" content="Madison's digital business card" />
 	<link rel="icon" data-site-favicon href="">
-	<link rel="stylesheet" href="/assets/css/HeaderFooter.css" />
-	<link rel="stylesheet" href="/assets/css/BusinessCard.css" />
+	<link rel="stylesheet" href="/Shared/HeaderFooter.css" />
+	<link rel="stylesheet" href="/BizCard/Assets/BusinessCard.css" />
 	<title>Madison's Business Card</title>
 </head>
 <body data-page="business-card">
@@ -30,15 +30,20 @@
 				
 				<div class="business-card-qr-section">
 				    <div class="business-card-qr" data-card-qr aria-live="polite"></div>
-				    <p class="business-card-qr-caption">Scan to share this business card</p>
+				    <p class="business-card-qr-caption" data-card-share-caption></p>
 				    <a class="business-card-qr-link" data-card-qr-link></a>
 				</div>
+                <div class="business-card-qr-section">
+                    <div class="business-card-qr" data-contact-qr aria-live="polite"></div>
+                    <p class="business-card-qr-caption" data-contact-caption></p>
+                    <a class="action-button contact-download" data-contact-download></a>
+                </div>
 			</section>
 		</div>
 	</main>
 
 	<div id="shared-footer"></div>
 
-	<script type="module" src="/assets/js/BusinessCard.js"></script>
+	<script type="module" src="/BizCard/Assets/BusinessCard.js"></script>
 </body>
 </html>

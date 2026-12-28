@@ -1,0 +1,68 @@
+{
+	"pageTitle": "Madison's Personal Card",
+	"metaDescription": "Personal contact card",
+	"eyebrow": "Personal Card",
+	"title": "Madison Arndt",
+	"subtitle": "Personal contact and social links",
+	"tagline": [
+		"I enjoy hiking, biking, kayaking, and getting outdoors."
+	],
+	"actions": [
+		{
+			"label": "Read Bio",
+			"href": "/Bio/"
+		},
+		{
+			"label": "View Links",
+			"href": "/Links/"
+		},
+		{
+			"label": "Email Me",
+			"href": "mailto:Arndt.Madison.1999@gmail.com"
+		},
+		{
+			"label": "Facebook",
+			"href": "https://www.facebook.com/madison.arndt.92/",
+			"newTab": true
+		},
+		{
+			"label": "Instagram",
+			"href": "https://www.instagram.com/arndt.madison.1999/?hl=en",
+			"newTab": true
+		},
+		{
+			"label": "Snapchat",
+			"href": "https://www.snapchat.com/@themadhood",
+			"newTab": true
+		}
+	],
+	"meta": [
+		{
+			"label": "East Bethal, MN"
+		},
+		{
+			"label": "Arndt.Madison.1999@gmail.com",
+			"href": "mailto:Arndt.Madison.1999@gmail.com"
+		},
+		{
+			"label": "Personal Site",
+			"href": "/index.html"
+		}
+	],
+	"contact": {
+		"firstName": "Madison",
+		"lastName": "Arndt",
+		"email": "Arndt.Madison.1999@gmail.com",
+		"emailType": "HOME",
+		"phone": "",
+		"phoneType": "CELL",
+		"url": "https://Arndt-Madison.github.io/"
+	},
+	"sharePath": "/BizCard/P/",
+	"ui": {
+		"shareCaption": "Scan to share this personal card",
+		"contactCaption": "Scan to add contact",
+		"downloadContact": "Save Contact (.vcf)",
+		"qrUnavailable": "QR code unavailable. Use the link or save the contact."
+	}
+}
